@@ -5,23 +5,17 @@
 
 
 <p align="center">
+  <img src="assets/banner.svg" alt="Awesome Cloud Managed Services Banner" width="100%"/>
+</p>
 
-  <a href="https://github.com"><img src="https://shields.io✔-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
-
-  <a href="https://discord.gg"><img src="https://shields.io" alt="Discord" /></a>
-
-  <img src="https://shields.io" alt="Stars"/>
-
-  <img src="https://shields.io" alt="Forks"/>
-
-  <img src="https://shields.io" alt="Issues"/>
-
-  <img src="https://shields.io" alt="License"/>
-
-  <img src="https://shields.io" alt="PRs Welcome"/>
-
-  <a href="https://github.com"><img alt="GitHub followers" src="https://shields.io" /></a>
-
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Cloud-Managed-Services/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Cloud-Managed-Services?style=flat-square" alt="Stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Cloud-Managed-Services/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Cloud-Managed-Services?style=flat-square" alt="Forks"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Cloud-Managed-Services/issues"><img src="https://img.shields.io/github/issues/ishandutta2007/Awesome-Cloud-Managed-Services?style=flat-square" alt="Issues"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Cloud-Managed-Services/blob/main/LICENSE"><img src="https://img.shields.io/github/license/ishandutta2007/Awesome-Cloud-Managed-Services?style=flat-square" alt="License"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Cloud-Managed-Services/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome"/></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
 
@@ -114,7 +108,7 @@ This repository tracks the modern Cloud Managed Services landscape across two di
 
 
 
-> The global Cloud Managed Services market exceeds **$145 billion+** in 2026 and is projected to surpass **$310 billion by 2033** (**11.4%+ CAGR**), accelerated by enterprise GenAI platform rollouts, mainframe/VMware cloud migrations, and sovereign cloud mandates. Global Systems Integrators and Cloud MSP titans (**Accenture Cloud First**, **Tata Consultancy Services**, **Deloitte Cloud**, **Infosys Cobalt**, **Capgemini**, **HCLTech**, **Cognizant**, **Wipro FullStride**, **Oracle ACS**, **Rackspace Technology**) anchor enterprise managed operations, while open-source platforms (**Kubernetes**, **Ansible**, **OpenTofu**, **Argo CD**, **Rancher**, **Crossplane**, **OpenCost**) allow organizations to build automated, self-hosted "Cloud-as-a-Service" control planes.
+> The global Cloud Managed Services market exceeds **$145 billion+** in 2026 and is projected to surpass **$310 billion by 2033** (**11.4%+ CAGR**), accelerated by enterprise GenAI platform rollouts, mainframe/VMware cloud migrations, and sovereign cloud mandates. The sector is **moderately fragmented**: Global Systems Integrators and Cloud MSP titans (**Accenture Cloud First**, **Tata Consultancy Services**, **Deloitte Cloud**, **Infosys Cobalt**, **Capgemini**, **HCLTech**, **Cognizant**, **Wipro FullStride**, **Oracle ACS**, **Rackspace Technology**) anchor large enterprise contracts, while specialized regional MSPs and open-source platforms (**Kubernetes**, **Ansible**, **OpenTofu**, **Argo CD**, **Rancher**, **Crossplane**, **OpenCost**) serve mid-market and cloud-native teams building self-hosted "Cloud-as-a-Service" control planes.
 
 
 
@@ -147,3 +141,58 @@ Below is a detailed comparison of leading Enterprise Cloud Managed Services Prov
 | **[Cognizant Cloud](https://cognizant.com)** | **~$38B+ Public Market Cap** (NASDAQ: CTSH; ~$20B+ revenue) | 🔷 Modern cloud infrastructure management, **Cognizant Skygrade™** autonomous operations, application modernization, and 24/7 SRE support. | AWS, Microsoft Azure, Google Cloud, Oracle, Hybrid Multi-Cloud & Kubernetes | **AWS/Azure Marketplace Private Offers** (Upfront commitment, MACC/EDP drawdown, or Per-Member-Per-Month for vertical platforms) | **No self-service free tier**; 0-day self-serve trial — **complimentary cloud modernization & cost-optimization review** |
 
 | **[Capgemini Cloud Services](https://capgemini.com)** | **~$30B–$35B+ Public Market Cap** (Euronext: CAP; ~$24B+ revenue) | 💠 Cloud Platform Engineering, Sovereign Cloud operations, and automated FinOps/GreenOps managed services across global enterprises. | AWS, Microsoft Azure, Google Cloud, OVHcloud, SAP, VMware & OpenStack private clouds | **AWS/Azure Marketplace Private Offers** (Upfront commitment, fixed-outcome milestones, & per-workload managed tiers) | **No self-service free tier**; 0-day self-serve trial — **custom cloud estate assessment & sovereign cloud consultation** |
+
+
+---
+
+## 🛠️ Open-Source GitHub Projects
+
+### ⭐ Top Open-Source Repositories (Ranked by Stars)
+
+Below is a curated list of open-source repositories powering **Day-2 Cloud Operations**, **Platform Engineering**, **GitOps**, **Multi-Cloud IaC**, and **FinOps**, sorted by GitHub star count (descending):
+
+- **[Kubernetes](https://github.com/kubernetes/kubernetes)** [![Stars](https://img.shields.io/github/stars/kubernetes/kubernetes?style=social&color=white)](https://github.com/kubernetes/kubernetes/stargazers) — ☸️ Production-grade container scheduling, automated rollouts, and self-healing orchestration across hybrid and multi-cloud clusters.
+- **[Ansible](https://github.com/ansible/ansible)** [![Stars](https://img.shields.io/github/stars/ansible/ansible?style=social&color=white)](https://github.com/ansible/ansible/stargazers) — ⚙️ Radically simple IT automation engine for configuration management, Day-2 patching, and multi-cloud provisioning.
+- **[Portainer](https://github.com/portainer/portainer)** [![Stars](https://img.shields.io/github/stars/portainer/portainer?style=social&color=white)](https://github.com/portainer/portainer/stargazers) — 🐳 Lightweight universal management UI for Kubernetes, Docker, Swarm, and edge infrastructure.
+- **[Backstage](https://github.com/backstage/backstage)** [![Stars](https://img.shields.io/github/stars/backstage/backstage?style=social&color=white)](https://github.com/backstage/backstage/stargazers) — 🎭 Open-source Internal Developer Portal (IDP) framework for standardizing golden paths, service catalogs, and cloud self-service.
+- **[OpenTofu](https://github.com/opentofu/opentofu)** [![Stars](https://img.shields.io/github/stars/opentofu/opentofu?style=social&color=white)](https://github.com/opentofu/opentofu/stargazers) — 🏗️ Open-source Infrastructure as Code (IaC) tool for declarative multi-cloud provisioning and state management.
+- **[Rancher](https://github.com/rancher/rancher)** [![Stars](https://img.shields.io/github/stars/rancher/rancher?style=social&color=white)](https://github.com/rancher/rancher/stargazers) — 🐮 Complete enterprise Kubernetes management platform for operating clusters across any cloud or on-premises environment.
+- **[Argo CD](https://github.com/argoproj/argo-cd)** [![Stars](https://img.shields.io/github/stars/argoproj/argo-cd?style=social&color=white)](https://github.com/argoproj/argo-cd/stargazers) — 🐙 Declarative GitOps continuous delivery tool for Kubernetes, enabling automated drift detection and multi-cluster sync.
+- **[NetBox](https://github.com/netbox-community/netbox)** [![Stars](https://img.shields.io/github/stars/netbox-community/netbox?style=social&color=white)](https://github.com/netbox-community/netbox/stargazers) — 🌐 Infrastructure Resource Modeling (IRM), IPAM, and DCIM source-of-truth for network and cloud automation.
+- **[AWX](https://github.com/ansible/awx)** [![Stars](https://img.shields.io/github/stars/ansible/awx?style=social&color=white)](https://github.com/ansible/awx/stargazers) — 🎛️ Web-based UI, REST API, and task engine for Ansible, providing RBAC, job scheduling, and enterprise workflow automation.
+- **[Crossplane](https://github.com/crossplane/crossplane)** [![Stars](https://img.shields.io/github/stars/crossplane/crossplane?style=social&color=white)](https://github.com/crossplane/crossplane/stargazers) — 🌉 Cloud-native control plane framework that turns Kubernetes into a universal multi-cloud Infrastructure-as-a-Service API.
+- **[Flux](https://github.com/fluxcd/flux2)** [![Stars](https://img.shields.io/github/stars/fluxcd/flux2?style=social&color=white)](https://github.com/fluxcd/flux2/stargazers) — 🔄 Open and extensible continuous delivery solution for Kubernetes powered by GitOps Toolkit.
+- **[OpenCost](https://github.com/opencost/opencost)** [![Stars](https://img.shields.io/github/stars/opencost/opencost?style=social&color=white)](https://github.com/opencost/opencost/stargazers) — 💰 CNCF vendor-neutral FinOps cost monitoring and allocation engine for Kubernetes and cloud spend.
+- **[Cloud Custodian](https://github.com/cloud-custodian/cloud-custodian)** [![Stars](https://img.shields.io/github/stars/cloud-custodian/cloud-custodian?style=social&color=white)](https://github.com/cloud-custodian/cloud-custodian/stargazers) — 🛡️ Rules engine for cloud security, compliance, and automated cost-governance across AWS, Azure, and GCP.
+- **[Zabbix](https://github.com/zabbix/zabbix)** [![Stars](https://img.shields.io/github/stars/zabbix/zabbix?style=social&color=white)](https://github.com/zabbix/zabbix/stargazers) — 📡 Enterprise-class open-source distributed monitoring solution for servers, networks, VMs, and cloud services.
+- **[Cluster API](https://github.com/kubernetes-sigs/cluster-api)** [![Stars](https://img.shields.io/github/stars/kubernetes-sigs/cluster-api?style=social&color=white)](https://github.com/kubernetes-sigs/cluster-api/stargazers) — 🧩 Kubernetes sub-project providing declarative APIs and tooling to simplify provisioning, upgrading, and operating multiple Kubernetes clusters.
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-Managed-Services&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Cloud-Managed-Services&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Cloud Managed Services**! 🙏
+
+If you find this curated directory helpful:
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** it to customize your own cloud operations stack
+- 📢 **Share** it with your SRE, Platform Engineering, and FinOps teams
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)** to support ongoing maintenance and curation!
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are welcome! Please open a Pull Request or Issue to add new Cloud Managed Services Providers, FinOps/GitOps tools, or updated pricing/tier details.
+
+---
+
+## ⚖️ Disclaimer
+
+All trademarks, logos, and brand names are the property of their respective owners. Pricing, free tier limits, and company valuations/revenues are based on publicly available information and are subject to change.
