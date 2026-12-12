@@ -149,7 +149,7 @@ Below is a detailed comparison of leading Enterprise Cloud Managed Services Prov
 
 ### ⭐ Top Open-Source Repositories (Ranked by Stars)
 
-Below is a curated list of open-source repositories powering **Day-2 Cloud Operations**, **Platform Engineering**, **GitOps**, **Multi-Cloud IaC**, and **FinOps**, sorted by GitHub star count (descending):
+Below is a curated list of open-source repositories powering **Day-2 Cloud Operations**, **Platform Engineering**, **GitOps**, **Multi-Cloud IaC**, and **FinOps**, sorted by GitHub Stars_Count (descending):
 
 - **[Kubernetes](https://github.com/kubernetes/kubernetes)** [![Stars](https://img.shields.io/github/stars/kubernetes/kubernetes?style=social&color=white)](https://github.com/kubernetes/kubernetes/stargazers) — ☸️ Production-grade container scheduling, automated rollouts, and self-healing orchestration across hybrid and multi-cloud clusters.
 - **[Ansible](https://github.com/ansible/ansible)** [![Stars](https://img.shields.io/github/stars/ansible/ansible?style=social&color=white)](https://github.com/ansible/ansible/stargazers) — ⚙️ Radically simple IT automation engine for configuration management, Day-2 patching, and multi-cloud provisioning.
